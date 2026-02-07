@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV - Kittisak Kaewneam</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Sarabun for professional Thai look -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      body {
+        font-family: "Sarabun", sans-serif;
+        background-color: #f3f4f6;
+        -webkit-print-color-adjust: exact;
+      }
+      .a4-container {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 20px auto;
+        background: white;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      }
+      @media print {
+        body {
+          background: none;
+        }
+        .a4-container {
+          margin: 0;
+          box-shadow: none;
+          width: 100%;
+        }
+        .no-print {
+          display: none;
+        }
+      }
+      .section-title {
+        position: relative;
+        padding-bottom: 0.5rem;
+        margin-bottom: 1rem;
+        border-bottom: 2px solid #e5e7eb;
+        color: #1f2937;
+        font-weight: 700;
+        font-size: 1.25rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .section-title::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 50px;
+        height: 2px;
+        background-color: #2563eb;
+      }
+    </style>
+  </head>
+  <body class="text-gray-700">
+    <!-- Control Bar (Visible only on screen) -->
+    <div class="no-print print:hidden fixed right-4 top-4 z-50">
+      <button
+        onclick="window.print()"
+        class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded shadow flex items-center gap-2 transition-colors"
+      >
+        <i class="fas fa-print"></i> บันทึกเป็น PDF / พิมพ์
+      </button>
+    </div>
+
+    <!-- CV Container (A4 Size) -->
+    <div
+      class="a4-container flex flex-col md:flex-row overflow-hidden rounded-sm"
+    >
+      <!-- Left Sidebar (Personal Info & Skills) -->
+      <aside class="w-full md:w-2/5 bg-slate-900 text-white p-8">
+        <div class="flex flex-col items-center mb-8">
+          <!-- Profile Image -->
+          <div
+            class="w-32 h-32 rounded-full bg-slate-700 border-4 border-slate-600 mb-4 flex items-center justify-center overflow-hidden"
+          >
+            <img
+              src="https://i.postimg.cc/ZKMrCr31/dawn-hold.jpg"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <h1 class="text-2xl font-bold text-center leading-tight mb-1">
+            นายกิตติศักดิ์ แก้วเนียม
+          </h1>
+          <p class="text-slate-400 text-sm text-center">
+            Mr. Kittisak Kaewneam
+          </p>
+          <div
+            class="mt-4 bg-blue-600 text-white text-xs px-3 py-1 rounded-full uppercase tracking-wider font-semibold"
+          >
+            นักวิชาการคอมพิวเตอร์
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="mb-8">
+          <h3
+            class="text-slate-300 uppercase tracking-widest text-sm font-bold border-b border-slate-700 pb-2 mb-4"
+          >
+            ข้อมูลติดต่อ
+          </h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-3">
+              <i class="fas fa-envelope mt-1 text-blue-400"></i>
+              <span>kittisak.k@psu.ac.th</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fas fa-map-marker-alt mt-1 text-blue-400"></i>
+              <span
+                >ฝ่ายหอสมุดจอห์น เอฟ เคนเนดี้<br />สำนักวิทยบริการ<br />มหาวิทยาลัยสงขลานครินทร์<br />วิทยาเขตปัตตานี</span
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Skills -->
+        <div class="mb-8">
+          <h3
+            class="text-slate-300 uppercase tracking-widest text-sm font-bold border-b border-slate-700 pb-2 mb-4"
+          >
+            ทักษะและความเชี่ยวชาญ
+          </h3>
+          <div class="space-y-4">
+            <div>
+              <p class="text-sm font-semibold mb-1">Web Development</p>
+              <div class="w-full bg-slate-700 h-2 rounded-full">
+                <div
+                  class="bg-blue-500 h-2 rounded-full"
+                  style="width: 90%"
+                ></div>
+              </div>
+              <!-- <p class="text-xs text-slate-400 mt-1">HTML, CSS, JS, PHP, Node.JS</p> -->
+            </div>
+            <div>
+              <p class="text-sm font-semibold mb-1">Database Systems</p>
+              <div class="w-full bg-slate-700 h-2 rounded-full">
+                <div
+                  class="bg-blue-500 h-2 rounded-full"
+                  style="width: 85%"
+                ></div>
+              </div>
+            </div>
+            <div>
+              <p class="text-sm font-semibold mb-1">IoT & Microcontrollers</p>
+              <div class="w-full bg-slate-700 h-2 rounded-full">
+                <div
+                  class="bg-blue-500 h-2 rounded-full"
+                  style="width: 80%"
+                ></div>
+              </div>
+              <!-- <p class="text-xs text-slate-400 mt-1">Arduino</p> -->
+            </div>
+            <div>
+              <p class="text-sm font-semibold mb-1">Multimedia & Graphic</p>
+              <div class="w-full bg-slate-700 h-2 rounded-full">
+                <div
+                  class="bg-blue-500 h-2 rounded-full"
+                  style="width: 75%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="mb-8">
+          <h3
+            class="text-slate-300 uppercase tracking-widest text-sm font-bold border-b border-slate-700 pb-2 mb-4"
+          >
+            ประวัติการศึกษา
+          </h3>
+          <div class="space-y-4">
+            <div>
+              <p class="text-blue-400 font-bold text-sm">2557</p>
+              <p class="font-semibold text-white">
+                วท.ม. การจัดการเทคโนโลยีสารสนเทศ
+              </p>
+              <p class="text-slate-400 text-xs">มหาวิทยาลัยสงขลานครินทร์</p>
+            </div>
+            <div>
+              <p class="text-blue-400 font-bold text-sm">2550</p>
+              <p class="font-semibold text-white">
+                ศศ.บ. การจัดการสารสนเทศและคอมพิวเตอร์
+              </p>
+              <p class="text-slate-400 text-xs">มหาวิทยาลัยสงขลานครินทร์</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Awards -->
+        <div>
+          <h3
+            class="text-slate-300 uppercase tracking-widest text-sm font-bold border-b border-slate-700 pb-2 mb-4"
+          >
+            เครื่องราชอิสริยาภรณ์
+          </h3>
+          <ul class="space-y-2 text-sm">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-medal text-yellow-500"></i>
+              <span>2563: ชั้นตรา บ.ช.</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-medal text-yellow-500"></i>
+              <span>2555: ชั้นตรา บ.ม.</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="w-full md:w-3/5 p-8 md:p-12 bg-white">
+        <!-- Summary Header (Optional for context) -->
+        <div class="mb-8">
+          <h2 class="text-3xl font-bold text-gray-800 mb-2">
+            ประวัติการทำงานและผลงาน
+          </h2>
+          <p class="text-gray-600 leading-relaxed">
+            หัวหน้ากลุ่มงานพัฒนาระบบสารสนเทศและเทคโนโลยีสารสนเทศ
+            มีประสบการณ์กว่า 18 ปี ในการพัฒนาระบบคอมพิวเตอร์ การจัดการฐานข้อมูล
+            และนวัตกรรมเพื่อการศึกษา
+          </p>
+        </div>
+
+        <!-- Work Experience -->
+        <section class="mb-8">
+          <h3 class="section-title">
+            <i class="fas fa-briefcase"></i> ประวัติการทำงาน
+          </h3>
+          <div class="pl-4 border-l-2 border-gray-200 ml-2 space-y-6">
+            <div class="relative">
+              <div
+                class="absolute -left-[21px] top-1.5 w-3 h-3 bg-blue-600 rounded-full border-2 border-white"
+              ></div>
+              <h4 class="font-bold text-lg text-gray-800">
+                นักวิชาการคอมพิวเตอร์
+              </h4>
+              <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                <i class="far fa-calendar-alt"></i> 2557 - ปัจจุบัน
+                <span class="mx-1">|</span>
+                <span class="text-blue-600 font-semibold">ชำนาญการ</span>
+              </div>
+              <p class="text-gray-600 text-sm">
+                สำนักวิทยบริการ มหาวิทยาลัยสงขลานครินทร์
+              </p>
+            </div>
+            <div class="relative">
+              <div
+                class="absolute -left-[21px] top-1.5 w-3 h-3 bg-gray-400 rounded-full border-2 border-white"
+              ></div>
+              <h4 class="font-bold text-lg text-gray-800">นักวิทยาศาสตร์</h4>
+              <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
+                <i class="far fa-calendar-alt"></i> 2550 - 2556
+              </div>
+              <p class="text-gray-600 text-sm">
+                สำนักวิทยบริการ มหาวิทยาลัยสงขลานครินทร์
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Innovations & Patents -->
+        <section class="mb-8">
+          <h3 class="section-title">
+            <i class="fas fa-lightbulb"></i> ทรัพย์สินทางปัญญาและนวัตกรรม
+          </h3>
+          <div class="space-y-4 mt-4">
+            <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+              <div class="flex items-start gap-3">
+                <i class="fas fa-microchip text-blue-600 mt-1 text-xl"></i>
+                <div>
+                  <h4 class="font-bold text-gray-800 text-sm">
+                    อนุสิทธิบัตร (2568)
+                  </h4>
+                  <p class="text-gray-700 text-sm mt-1">
+                    ระบบตรวจวัดและควบคุมสภาพอากาศและฝุ่นละอองขนาดเล็กไม่เกิน 2.5
+                    ไมโครเมตร (PM 2.5)
+                    อัตโนมัติแบบเรียลไทม์ผ่านเครือข่ายอินเทอร์เน็ต
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-green-50 p-4 rounded-lg border border-green-100">
+              <div class="flex items-start gap-3">
+                <i class="fas fa-hands-helping text-green-600 mt-1 text-xl"></i>
+                <div>
+                  <h4 class="font-bold text-gray-800 text-sm">
+                    ผลงานเพื่อสังคม (2567)
+                  </h4>
+                  <p class="text-gray-700 text-sm mt-1">
+                    ระบบรายงานสถานการณ์อุทกภัย
+                    ศูนย์บัญชาการเหตุการณ์จังหวัดปัตตานี กรณีอุทกภัย วาตภัย
+                    และดินถล่ม
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Publications (Full List) -->
+        <section>
+          <h3 class="section-title">
+            <i class="fas fa-book-open"></i> ผลงานทางวิชาการตีพิมพ์
+          </h3>
+          <div class="space-y-4 mt-4 text-sm">
+            <!-- 2024 -->
+            <div>
+              <span
+                class="inline-block px-2 py-0.5 bg-gray-200 text-gray-700 text-xs font-bold rounded mb-1"
+                >2567 (2024)</span
+              >
+              <p class="text-gray-700 mb-2">
+                <span class="font-bold text-blue-800">Kaewneam, K.</span>, &
+                Nopchanasupab, S. "Real-time monitoring and control of indoor
+                and outdoor air quality..."
+                <i class="text-gray-500">PULINET Journal</i>, 11(1), 1-10.
+              </p>
+              <p class="text-gray-700">
+                Leamsuwan, S.,
+                <span class="font-bold text-blue-800">Kaewneam, K.</span>, et
+                al. "JFK Human Library: A service of sharing knowledge..."
+                <i class="text-gray-500">PULINET Journal</i>, 11(2), 1-10.
+              </p>
+            </div>
+            <!-- 2023 -->
+            <div>
+              <span
+                class="inline-block px-2 py-0.5 bg-gray-200 text-gray-700 text-xs font-bold rounded mb-1"
+                >2566 (2023)</span
+              >
+              <p class="text-gray-700">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >
+                และพนิตา แวดือรามัน.
+                "การควบคุมติดตามหนี้สินและทรัพยากรค้างส่งของห้องสมุด..."
+                <i class="text-gray-500">การประชุมวิชาการ PULINET ครั้งที่ 13</i
+                >.
+              </p>
+            </div>
+            <!-- 2022 -->
+            <div>
+              <span
+                class="inline-block px-2 py-0.5 bg-gray-200 text-gray-700 text-xs font-bold rounded mb-1"
+                >2565 (2022)</span
+              >
+              <p class="text-gray-700">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >
+                และคณะ. "ระบบขอยืมหนังสือออนไลน์ หอสมุดจอห์น เอฟ เคนเนดี้"
+                <i class="text-gray-500">การประชุมวิชาการ PULINET ครั้งที่ 12</i
+                >.
+              </p>
+            </div>
+            <!-- 2019 -->
+            <div>
+              <span
+                class="inline-block px-2 py-0.5 bg-gray-200 text-gray-700 text-xs font-bold rounded mb-1"
+                >2562 (2019)</span
+              >
+              <p class="text-gray-700 mb-2">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >
+                และนิรมิตร์ ยอดเกลี้ยง. "AV Self-Check
+                บริการยืมโสตทัศนวัสดุด้วยตนเองผ่าน QR Code"
+                <i class="text-gray-500">วารสาร PULINET</i>, 6(2), 75–88.
+              </p>
+              <p class="text-gray-700">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >, สุภาวดี มโนรัตน์สกุล และกมลทิพย์ หลงหา. "Full Paper Access
+                บริการช่วยการเข้าถึงเอกสารฉบับเต็ม..."
+                <i class="text-gray-500">การประชุมวิชาการ PULINET ครั้งที่ 9</i
+                >.
+              </p>
+            </div>
+            <!-- 2018 -->
+            <div>
+              <span
+                class="inline-block px-2 py-0.5 bg-gray-200 text-gray-700 text-xs font-bold rounded mb-1"
+                >2561 (2018)</span
+              >
+              <p class="text-gray-700 mb-2">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >
+                และจุฑารัตน์ ปานผดุง. "ฐานข้อมูลบุคคลสำคัญ
+                มหาวิทยาลัยสงขลานครินทร์"
+                <i class="text-gray-500">PULINET วิชาการ ครั้งที่ 8</i>.
+              </p>
+              <p class="text-gray-700">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >
+                และคณะ. "IT Help Desk"
+                <i class="text-gray-500">PULINET วิชาการ ครั้งที่ 8</i>.
+              </p>
+            </div>
+            <!-- 2016 -->
+            <div>
+              <span
+                class="inline-block px-2 py-0.5 bg-gray-200 text-gray-700 text-xs font-bold rounded mb-1"
+                >2559 (2016)</span
+              >
+              <p class="text-gray-700 mb-2">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >. "ระบบนำชมห้องสมุดเสมือนจริง: JFK360 Virtual Library Tour"
+                <i class="text-gray-500">วารสาร PULINET</i>, 3(2), 1–10.
+              </p>
+              <p class="text-gray-700">
+                รวีวรรณ ขำพล และ<span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >. "ระบบบทเรียนออนไลน์ JFK Online Course"
+                <i class="text-gray-500"
+                  >การประชุมวิชาการระดับชาติ PULINET ครั้งที่ 6</i
+                >.
+              </p>
+            </div>
+            <!-- 2015 -->
+            <div>
+              <span
+                class="inline-block px-2 py-0.5 bg-gray-200 text-gray-700 text-xs font-bold rounded mb-1"
+                >2558 (2015)</span
+              >
+              <p class="text-gray-700">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >. "JFK Library News Alert! ระบบ SMS แจ้งข่าวประชาสัมพันธ์..."
+                <i class="text-gray-500">วารสาร PULINET</i>, 2(1), 1–10.
+              </p>
+            </div>
+            <!-- 2014 -->
+            <div>
+              <span
+                class="inline-block px-2 py-0.5 bg-gray-200 text-gray-700 text-xs font-bold rounded mb-1"
+                >2557 (2014)</span
+              >
+              <p class="text-gray-700">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >
+                และคณะ. "Book Hunter:
+                แอพพลิเคชั่นชี้ตำแหน่งจัดเก็บทรัพยากรสารสนเทศ..."
+                <i class="text-gray-500">วารสาร PULINET</i>, 1(1), 27–40.
+              </p>
+            </div>
+            <!-- 2012 -->
+            <div>
+              <span
+                class="inline-block px-2 py-0.5 bg-gray-200 text-gray-700 text-xs font-bold rounded mb-1"
+                >2555 (2012)</span
+              >
+              <p class="text-gray-700">
+                <span class="font-bold text-blue-800"
+                  >กิตติศักดิ์ แก้วเนียม</span
+                >
+                และแสงสุรีย์ วสุพงศ์อัยยะ.
+                "การบริหารจัดการสารสนเทศอิเล็กทรอนิกส์ในห้องสมุดด้วยโปรแกรมโอเพ่นซอร์ส..."
+                <i class="text-gray-500">การสัมมนา PULINET วิชาการ ครั้งที่ 2</i
+                >.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
